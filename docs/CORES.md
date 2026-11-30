@@ -259,7 +259,15 @@ the one a mod that uses it names in `resources.core`.
   used core storage, handed to its mod once as it loads (0.20,
   `ev_store_adopt`; ADAPTING.md, "Mod storage (core-ar2 0.2, Analog Rytm
   MKII)"). The mods' area above stock's USB feedback ring (0.21;
-  DEVICES.md, "The Analog Rytm MKII (1.73, 1.74)").
+  DEVICES.md, "The Analog Rytm MKII (1.73, 1.74)"). Its companions with
+  Modwerk's Rytm base's names, so Modwerk's Rytm mods link on it
+  (ADAPTING.md, "Modwerk's Rytm names"):
+  - [sendbus-ar2](../mods/sendbus-ar2): the send bus and its effects
+    (`mw_fx`), A-H as lockable FX-track parameters;
+  - [voices-ar2](../mods/voices-ar2): digital voices (`mw_voices`,
+    `mw_voice_run`), `ev_sound_applied` and the machine list's sections
+    (`mw_machine_sections`);
+  - [amp-ar2](../mods/amp-ar2): the amp envelope's record (`ev_amp_record`).
 - **Analog Four MKII** ([mods/core-a4mk2](../mods/core-a4mk2), a proof of
   concept): core-ar2's events and mod storage at the A4's addresses
   (ADAPTING.md, "Mod storage (core-a4mk2 0.1)"), and parameter pages, whose
